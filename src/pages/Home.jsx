@@ -95,7 +95,7 @@ export default function Home() {
           />
 
           <div className="absolute inset-0 bg-black/40" aria-hidden="true" />
-          {/*}
+
           <div className="relative z-20 flex flex-col items-center justify-center w-full text-center text-white px-6 py-16">
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2">
               {tHome("classSections.intakeHeader")}
@@ -123,9 +123,9 @@ export default function Home() {
             <p className="text-base md:text-lg mt-4">
               {tHome("classSections.nextIntake")} {formattedDateRange}
             </p>
-          </div> */}
+          </div>
         </section>
-        {/*
+
         <SignUpModal
           isOpen={modalOpen}
           onClose={() => setModalOpen(false)}
@@ -133,7 +133,7 @@ export default function Home() {
           startDate={intakeConfig.startDate}
           endDate={intakeConfig.endDate}
         />
-*/}
+
         <InfoCards />
         <div className="bottomChevron"></div>
       </div>
